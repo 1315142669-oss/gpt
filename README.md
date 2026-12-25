@@ -52,3 +52,7 @@ GPT 长效接码（美国）目前维护中，优惠价为 **28.88 元/份**，�
 使用微信扫一扫，或保存下图后在微信中识别二维码，添加「回溯」为好友。
 
 <a href="wechat.png"><img src="wechat.png" width="320" alt="回溯的微信二维码，微信号 huisu2018"></a>
+
+交流群，不定时抽奖（plus可折现）。
+
+<a href="group.png"><img src="group.png" width="320" alt="QQ 交流群二维码，群号 1048736510"></a>
