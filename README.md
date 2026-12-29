@@ -46,12 +46,12 @@ GPT 长效接码（美国）目前维护中，优惠价为 **28.88 元/份**，�
 
 ## 客服联系
 
-- 微信客服：**huisu2018**
+- 微信客服：**huisu2017**
 - QQ 客服：**1315142669**
 
 使用微信扫一扫，或保存下图后在微信中识别二维码，添加「回溯」为好友。
 
-<a href="wechat.png"><img src="wechat.png" width="320" alt="回溯的微信二维码，微信号 huisu2018"></a>
+<a href="wechat.png"><img src="wechat.png" width="320" alt="微信二维码，微信号 huisu2017"></a>
 
 交流群，不定时抽奖（plus可折现）。
 
