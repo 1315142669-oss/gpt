@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="202" viewBox="0 0 920 202" role="img" aria-label="开通流程示意图">
+<rect width="920" height="202" rx="22" fill="#f0f6f2"/>
+<g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+<g transform="translate(118 69)">
+<path d="M56 0h116m-8-7 8 7-8 7" stroke="#78a38e" stroke-width="2.5" fill="none"/>
+<circle r="42" fill="#fff"/>
+<g fill="none" stroke="#106347" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-21" y="-16" width="42" height="32" rx="5"/><path d="M-21 -6H21M-14 -11h1m5 0h1M-6 5H8m-5-5 5 5-5 5"/></g>
+<text y="91" font-size="27" font-weight="600" fill="#152f24">登录网页版</text></g>
+<g transform="translate(346 69)">
+<path d="M56 0h116m-8-7 8 7-8 7" stroke="#78a38e" stroke-width="2.5" fill="none"/>
+<circle r="42" fill="#fff"/>
+<g fill="none" stroke="#106347" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cy="-7" r="8"/><path d="M-16 16v-3a16 12 0 0 1 30-5M5 15l5 5 10-12"/></g>
+<text y="91" font-size="27" font-weight="600" fill="#152f24">核对账号</text></g>
+<g transform="translate(574 69)">
+<path d="M56 0h116m-8-7 8 7-8 7" stroke="#78a38e" stroke-width="2.5" fill="none"/>
+<circle r="42" fill="#fff"/>
+<g fill="none" stroke="#106347" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-21" y="-15" width="42" height="30" rx="5"/><path d="M-21 -5H21M-13 6h11"/></g>
+<text y="91" font-size="27" font-weight="600" fill="#152f24">确认订阅</text></g>
+<g transform="translate(802 69)">
+
+<circle r="42" fill="#106347"/>
+<g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle r="19"/><path d="M-9 0l6 6 13-13"/></g>
+<text y="91" font-size="27" font-weight="600" fill="#152f24">查看结果</text></g>
+</g></svg>

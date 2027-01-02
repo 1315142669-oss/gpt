@@ -4,20 +4,21 @@ ChatGPT Plus 和 Pro 支持 24 小时自助下单。点击套餐名称即可前�
 
 ## 套餐价格
 
-| 套餐 | 优惠价（元/月） | 原价（元/月） |
-| :--- | ---: | ---: |
-| [ChatGPT Plus](https://prodclub.ai/r/NM3HHY) | **128.88** | ~~168.00~~ |
-| [ChatGPT Pro 10x](https://prodclub.ai/r/NM3HHY) | **699.00** | ~~800.00~~ |
-| [ChatGPT Pro 20x](https://prodclub.ai/r/NM3HHY) | **1,258.00** | ~~1,588.00~~ |
-| [ChatGPT Pro 50x](https://prodclub.ai/r/NM3HHY) | **3,725.00** | ~~4,300.00~~ |
-
-GPT 长效接码（美国）目前维护中，优惠价为 **28.88 元/份**，原价为 ~~35.00 元/份~~，有效期为 21–30 天。
+| 套餐 | 优惠价（元） | 原价（元） | 计费单位 |
+| :--- | ---: | ---: | :---: |
+| [ChatGPT Plus](https://prodclub.ai/r/NM3HHY) | **128.88** | ~~168.00~~ | 每月 |
+| [ChatGPT Pro 10x](https://prodclub.ai/r/NM3HHY) | **699.00** | ~~800.00~~ | 每月 |
+| [ChatGPT Pro 20x](https://prodclub.ai/r/NM3HHY) | **1,258.00** | ~~1,588.00~~ | 每月 |
+| [ChatGPT Pro 50x](https://prodclub.ai/r/NM3HHY) | **3,725.00** | ~~4,300.00~~ | 每月 |
+| GPT 接码 | **25** | — | 每份 |
 
 ## 充值自助网站
 
 **24 小时营业：** [https://prodclub.ai/r/NM3HHY](https://prodclub.ai/r/NM3HHY)
 
 请使用上方完整链接进入或分享，以便保留优惠码。付款前请核对套餐和实付金额，最终价格以订单页为准。
+
+> **续费提示**　如果续费时发现价格恢复为原价，请换一个浏览器打开上方完整链接下单，或联系[客服](#客服联系)。
 
 ## ChatGPT Plus / Pro 开通条件
 
@@ -40,9 +41,20 @@ GPT 长效接码（美国）目前维护中，优惠价为 **28.88 元/份**，�
 2. **开通后**，从订单邮件中找到订单号。多笔订单合并开票时，请列出每笔订单号。
 3. **申请时**，向客服提供发票抬头和开票金额。单位开票还需提供税号，请核对信息后再提交。
 
+## 开通教程可参考（演示）
+
+![开通流程示意图：登录网页版、核对账号、确认订阅、查看结果](subscription-guide.svg)
+
+1. 登录 [ChatGPT 网页版](https://chatgpt.com/)。
+2. 核对当前账号、已有订阅和到期时间，确认要开通的套餐。
+3. 核对金额和续费周期，选择无需向第三方提交登录凭据的方式完成订阅。
+4. 开通后，回到 ChatGPT 刷新页面，确认账号已显示所选套餐。
+
+> 请勿将密码、验证码或登录会话（Session）发给他人或粘贴到第三方网站。
+
 ## 网站预览
 
-[![ProdClub 资源大厅，含 Plus、Pro 10x、Pro 20x 和 Pro 50x 报价](prodclub.png)](https://prodclub.ai/r/NM3HHY)
+[![ProdClub 资源大厅，含 ChatGPT Plus、Pro 和 GPT 接码报价](prodclub.png)](https://prodclub.ai/r/NM3HHY)
 
 ## 客服联系
 
@@ -53,6 +65,10 @@ GPT 长效接码（美国）目前维护中，优惠价为 **28.88 元/份**，�
 
 <a href="wechat.png"><img src="wechat.png" width="320" alt="微信二维码，微信号 Huisu2017"></a>
 
-交流群，不定时抽奖（plus可折现）。
+## QQ 交流群
+
+**群号：1048736510**
+
+建议加入交流群，咨询售后或办理升级更方便。群里也会经常分享各类 AI 资讯，并不定期抽奖（Plus 可折现）。
 
 <a href="group.png"><img src="group.png" width="320" alt="QQ 交流群二维码，群号 1048736510"></a>
